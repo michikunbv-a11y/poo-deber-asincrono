@@ -9,7 +9,6 @@ public class Pedido {
         return subtotal;
     }
 
-    // Clase estática anidada: no necesita un objeto Pedido
     public static class CalculadoraImpuestos {
         public static final double IVA_ECUADOR = 15;
 
